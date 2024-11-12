@@ -210,7 +210,7 @@ export const CreateTaskForm = ({ onCancel, memberOptions, projectOptions }: Crea
                 Cancel
               </Button>
 
-              <Button onClick={() => console.log(createTaskForm.getValues())} disabled={isPending} type="submit" size="lg">
+              <Button disabled={isPending} type="submit" size="lg">
                 Create Task
               </Button>
             </div>
